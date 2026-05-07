@@ -1,0 +1,29 @@
+body{
+    background-color:antiquewhite;
+    color: black;
+}
+.div-contaner{
+    display: grid;
+    gap: 10px;
+    top: 10px;
+}
+.home{
+    display: flex;
+    justify-content: center;
+}
+.details{
+     display: flex;
+    justify-content: center;
+}
+.content{
+     display: flex;
+    justify-content: center;
+}
+.coupon{
+     display: flex;
+    justify-content: center;
+}
+.value{
+     display: flex;
+    justify-content: center;
+}
